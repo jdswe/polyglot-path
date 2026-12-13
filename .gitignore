@@ -1,0 +1,13 @@
+# private study files: never published
+journal/
+corrections/
+worksheets/
+.claude/
+
+# voice engine, models and installs (large; re-download to record audio)
+tools/*
+!tools/make-audio.mjs
+!tools/package.json
+!tools/package-lock.json
+node_modules/
+*.wav

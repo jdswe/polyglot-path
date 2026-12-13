@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Polyglot Path</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cf0"/><stop offset="1" stop-color="#4a2fc4"/></linearGradient>
+    <radialGradient id="glow" cx=".25" cy=".15" r=".8"><stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a9c"/><stop offset="1" stop-color="#ff9f68"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fdca4"/><stop offset="1" stop-color="#17b07f"/></linearGradient>
+    <linearGradient id="butter" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe07a"/><stop offset="1" stop-color="#ffbf3c"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="124" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="124" fill="url(#glow)"/>
+
+  <!-- mint bubble (back, right): "Olá" -->
+  <g>
+    <path d="M396 266 L436 318 L348 270 Z" fill="#17b07f"/>
+    <rect x="196" y="96" width="244" height="174" rx="66" fill="url(#mint)"/>
+    <text x="318" y="210" text-anchor="middle" font-family="Ubuntu" font-weight="700" font-size="88" fill="#ffffff">Olá</text>
+  </g>
+
+  <!-- soft shadow of the front bubble -->
+  <rect x="70" y="228" width="276" height="200" rx="78" fill="#24127a" opacity=".28"/>
+
+  <!-- coral bubble (front, left): "Aa" -->
+  <g>
+    <path d="M112 392 L86 466 L180 402 Z" fill="#ff8a7e"/>
+    <rect x="66" y="212" width="276" height="200" rx="78" fill="url(#coral)"/>
+    <text x="204" y="352" text-anchor="middle" font-family="Ubuntu" font-weight="700" font-size="124" fill="#ffffff">Aa</text>
+  </g>
+
+  <!-- small butter bubble (top left): "ç" -->
+  <g>
+    <path d="M98 168 L84 204 L130 176 Z" fill="#ffbf3c"/>
+    <circle cx="124" cy="128" r="54" fill="url(#butter)"/>
+    <text x="124" y="150" text-anchor="middle" font-family="Ubuntu" font-weight="700" font-size="66" fill="#6a4300">ç</text>
+  </g>
+</svg>
